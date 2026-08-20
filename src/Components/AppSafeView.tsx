@@ -2,11 +2,17 @@ import { StyleSheet, Text, View } from "react-native";
 import React, { Children } from "react";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import { AppColors } from "../Constants/Colors";
+import { vs } from "react-native-size-matters";
 
 const AppSafeView = ({ children }) => {
   return (
-    <SafeAreaProvider style={{ backgroundColor: AppColors.Background }}>
-      <SafeAreaView style={{ flex: 1 }}>{children}</SafeAreaView>
+    <SafeAreaProvider style={{ flex: 1 }}>
+      <SafeAreaView
+        style={{ flex: 1, backgroundColor: "#061426" }}
+        edges={["top"]}
+      >
+        {children}
+      </SafeAreaView>
     </SafeAreaProvider>
   );
 };
